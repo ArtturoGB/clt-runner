@@ -36,6 +36,7 @@
   "name":"clt-runner",
   "resources":[
     {"id":{"name":"obj_espaco","path":"objects/obj_espaco/obj_espaco.yy",},},
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"rm_pagina1","path":"rooms/rm_pagina1/rm_pagina1.yy",},},
     {"id":{"name":"rm_pagina2","path":"rooms/rm_pagina2/rm_pagina2.yy",},},
@@ -47,6 +48,7 @@
     {"id":{"name":"spr_pagina2","path":"sprites/spr_pagina2/spr_pagina2.yy",},},
     {"id":{"name":"spr_pagina3","path":"sprites/spr_pagina3/spr_pagina3.yy",},},
     {"id":{"name":"spr_pagina4","path":"sprites/spr_pagina4/spr_pagina4.yy",},},
+    {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
