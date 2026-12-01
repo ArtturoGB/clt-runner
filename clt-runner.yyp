@@ -42,6 +42,7 @@
     {"id":{"name":"rm_pagina3","path":"rooms/rm_pagina3/rm_pagina3.yy",},},
     {"id":{"name":"rm_pagina4","path":"rooms/rm_pagina4/rm_pagina4.yy",},},
     {"id":{"name":"spr_espaco","path":"sprites/spr_espaco/spr_espaco.yy",},},
+    {"id":{"name":"spr_fundo","path":"sprites/spr_fundo/spr_fundo.yy",},},
     {"id":{"name":"spr_pagina1","path":"sprites/spr_pagina1/spr_pagina1.yy",},},
     {"id":{"name":"spr_pagina2","path":"sprites/spr_pagina2/spr_pagina2.yy",},},
     {"id":{"name":"spr_pagina3","path":"sprites/spr_pagina3/spr_pagina3.yy",},},
